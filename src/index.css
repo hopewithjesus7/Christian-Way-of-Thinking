@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #8e65b3;
+  --color-secondary: #8e9e8c;
+  --color-on-surface: #383833;
+  --color-surface: #fffcf7;
+  --color-surface-low: #fcf9f3;
+  --color-surface-lowest: #ffffff;
+  --color-surface-bright: #fffcf7;
+  --color-outline-variant: #bbb9b2;
+
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Newsreader", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+  --shadow-editorial: 0 12px 32px -4px rgba(56, 56, 51, 0.06);
+}
+
+@layer utilities {
+  .bg-glass {
+    background-color: rgba(255, 252, 247, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+  
+  .bg-primary-gradient {
+    background: linear-gradient(45deg, var(--color-primary), #a881cc);
+  }
+
+  .ghost-border {
+    border: 1px solid rgba(187, 185, 178, 0.15);
+  }
+  
+  .focus-ghost-border:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(147, 129, 158, 0.3);
+  }
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+}
